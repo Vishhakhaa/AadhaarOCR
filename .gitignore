@@ -1,0 +1,42 @@
+
+# Python environments
+.venv/
+.venv-paddle/
+venv/
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Aadhaar samples and debug files
+backend/samples/
+backend/debug/
+
+# Generated images
+backend/*.png
+
+# OCR model/cache files
+# backend/tessdata/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Allow example environment configuration
+!.env.example
+
+# Logs
+*.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
